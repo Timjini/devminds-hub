@@ -1,7 +1,7 @@
 import { DictionaryProvider, LanguageProvider } from "@/app/contexts";
 import { getDictionary } from "@/lib/dictionary";
 import { Suspense } from "react";
-import LandingPage from "./landing-page";
+import LandingPage from "./pages/landing-page";
 
 interface PageProps {
   params: Promise<{
