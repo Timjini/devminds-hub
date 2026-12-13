@@ -3,7 +3,7 @@ import { academyItems, footerItems } from "@/app/data/temp";
 import Image from "next/image";
 import Link from "next/link";
 
-const Footer = () => {
+export default async function Footer(){
   return (
     <footer className="relative bg-black text-white overflow-hidden border-t border-red-900/30">
       {/* 1. BIG ENERGY BACKGROUND TEXT */}
@@ -107,7 +107,7 @@ const Footer = () => {
         {/* BOTTOM BAR */}
         <div className="mt-16 pt-8 border-t border-stone-900 flex flex-col md:flex-row justify-between items-center gap-4">
           <span className="text-stone-500 text-sm font-aldrich tracking-widest uppercase">
-            © {new Date().getFullYear()} Chambers For Sport™
+            ©  2026 Chambers For Sport™
           </span>
           <div className="flex gap-8 text-xs uppercase tracking-[0.2em] text-stone-600 font-bold">
             <Link
@@ -131,5 +131,3 @@ const Footer = () => {
     </footer>
   );
 };
-
-export default Footer;

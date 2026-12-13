@@ -1,7 +1,7 @@
 "use client";
 
+import { Dictionary } from "@/lib/dictionary";
 import React, { createContext, useContext } from "react";
-import { Dictionary } from "../lib/dictionary";
 
 const DictionaryContext = createContext<Dictionary | null>(null);
 

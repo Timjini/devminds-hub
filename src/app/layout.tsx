@@ -5,7 +5,7 @@ import Footer from "@/widgets/footer";
 import Navbar from "@/widgets/navbar";
 import { GoogleTagManager } from "@next/third-parties/google";
 import { Geist } from "next/font/google";
-import { cookies } from "next/headers";
+import { Suspense } from "react";
 import { DictionaryProvider, LanguageProvider } from "./contexts";
 import "./globals.css";
 import QueryProvider from "./query-provider";
@@ -22,16 +22,13 @@ interface LayoutProps {
 
 export default async function RootLayout({ children, params }: LayoutProps) {
   const resolvedParams = await params;
-  const cookieStore = await cookies();
-  const langCookie = cookieStore.get("lang")?.value;
-
-  const language = resolvedParams?.lang || langCookie || "en";
+  const language = resolvedParams?.lang || "en";
   const dict = await getDictionary(language);
   const dir = language === "ar" ? "rtl" : "ltr";
 
   return (
     <html
-      lang={language || "en"}
+      lang={language}
       className={cn("font-sans", geist.variable, "dark")}
       dir={dir}
       data-theme="dark"
@@ -41,15 +38,17 @@ export default async function RootLayout({ children, params }: LayoutProps) {
         <LanguageProvider value={language}>
           <DictionaryProvider dictionary={dict}>
             <ThemeProvider
-                attribute="class"
-                defaultTheme="system"
-                enableSystem
-                disableTransitionOnChange
-              >
-                  <Navbar />
-                  <QueryProvider>{children}</QueryProvider>
-                  <Toaster />
-                  <Footer />
+              attribute="class"
+              defaultTheme="system"
+              enableSystem
+              disableTransitionOnChange
+            >
+              <Suspense fallback={<div className="h-16 w-full" aria-hidden="true" />}>
+                <Navbar />
+              </Suspense>
+              <QueryProvider>{children}</QueryProvider>
+              <Toaster />
+              <Footer />
             </ThemeProvider>
           </DictionaryProvider>
         </LanguageProvider>

@@ -2,8 +2,8 @@
 import PageHeader from "@/app/components/common/page-header";
 import Image from "next/image";
 import { useParams } from "next/navigation";
+import { Suspense } from "react";
 
-// Mock function - Replace with your actual database/API call
 const baseUrl = "https://pub-bc4cae30cb704275a2d82ae56b32c9b6.r2.dev/coaches/";
 const getCoachData = (slug: string) => {
   const coaches = [
@@ -69,7 +69,7 @@ const getCoachData = (slug: string) => {
   return coaches.find((c) => c.url === slug);
 };
 
-const CoachProfilePage = () => {
+function CoachProfileContent() {
   const params = useParams();
   const slug = params.slug as string;
   const coach = getCoachData(slug.toLowerCase());
@@ -135,4 +135,10 @@ const CoachProfilePage = () => {
   );
 };
 
-export default CoachProfilePage;
+export default function CoachProfilePage() {
+  return (
+    <Suspense fallback={<div className="p-8">Loading coach profile...</div>}>
+      <CoachProfileContent />
+    </Suspense>
+  );
+}

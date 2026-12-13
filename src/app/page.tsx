@@ -10,8 +10,8 @@ import Link from "next/link";
 import ActionCard from "./components/common/action-card";
 import EnergeticButton from "./components/common/energetic-button";
 
-export default function Page() {
-  const currentYear = new Date().getFullYear();
+export default async function Page() {
+  // const currentYear = new Date().getFullYear();
 
   // Coach cards
   const cardItems = coachesInfo.map((card) => {
@@ -50,7 +50,7 @@ export default function Page() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="relative">
             <div className="absolute -top-10 -left-10 font-aldrich text-[8rem] md:text-[20rem] text-stone-900 leading-none font-black select-none pointer-events-none opacity-10">
-              {currentYear}
+              2026
             </div>
             <div className="relative z-10">
               <h2 className="font-aldrich text-5xl md:text-6xl font-black uppercase mb-8 leading-none">

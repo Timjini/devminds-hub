@@ -1,4 +1,4 @@
-import { UserState } from "@/app/types/auth";
+import { User, UserState } from "@/entites/user/types";
 import { StateCreator } from "zustand";
 
 export interface UserSlice {

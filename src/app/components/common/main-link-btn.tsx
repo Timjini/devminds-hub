@@ -1,5 +1,5 @@
-import { ILinkButton } from "@/app/types/common";
 import Link from "next/link";
+import { ILinkButton } from "../types";
 
 export default function MainLinkBtn(buttonInfo: ILinkButton) {
   return (

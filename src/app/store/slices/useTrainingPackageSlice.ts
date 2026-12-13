@@ -1,4 +1,4 @@
-import { TrainingPackage, TrainingPackageState } from "@/app/types/trainingPackages";
+import { TrainingPackage, TrainingPackageState } from "@/entites/training-package/types";
 import { StateCreator } from "zustand";
 
 export interface TrainingPackageSlice {
