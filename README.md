@@ -1,23 +1,36 @@
-## Intro
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-The repo contains multiple projects to quickly kick-start a web app or a brand website.
-No need to test or write components, as the shared ui contains multiple choices to choose from.
-Just adapt theme.css to your brand colors and choose the components you need. Translation is easy
-using JSON dictionaries.
+## Getting Started
 
-### Current Features
+First, run the development server:
 
-- Monorepo Architecture: Built with TypeScript for type safety across apps and packages.
-- Shared UI Library: Tested component library supporting multiple design skins and styling via Tailwind CSS.
-- Easy DB connection using Drizzle.
-- Common forms protected with Turnstile (Cloudflare).
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-#### Web Applications:
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-- Marketing Website: Public-facing acquisition site.
-- Brand Website: Digital brand presence and media.
-- The Gym: App with interactive forms managed via React Hook Form.
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-- Localization: Multi-language translation support.
-- Database & API: Drizzle ORM connected to a MySQL database with API integrations.
-- Tooling & Quality: Configured with Jest for testing and ESLint for code quality.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

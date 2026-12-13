@@ -1,0 +1,15 @@
+services:
+  nextjs-app:
+    container_name: nextjs-app
+    build:
+      context: .
+      dockerfile: Dockerfile
+      # args:
+      #   NEXT_PUBLIC_API_URL: https://api.yourdomain.com
+    restart: unless-stopped
+    ports:
+      - "3022:3000"
+    env_file:
+      - .env.production
+    environment:
+      - NODE_ENV=production
