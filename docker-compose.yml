@@ -1,6 +1,6 @@
 services:
-  nextjs-app:
-    container_name: nextjs-app
+  academy:
+    container_name: academy
     build:
       context: .
       dockerfile: Dockerfile
