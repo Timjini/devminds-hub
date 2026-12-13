@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+
+
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+/* FONTS =========================================== */
+@font-face {
+  font-family: BebasNeue-Regular;
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../../public/fonts/BebasNeue-Regular.ttf");
+}
+
+/* @font-face {
+  font-family: Knockout-Bold;
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../../public/assets/fonts/Knockout-Bold.ttf");
+} */
+
+@theme {
+  --font-roboto: "Roboto", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-display: "BebasNeue-Regular", sans-serif;
+  /* --font-knockout: "Knockout-Bold", sans-serif; */
+  --color-brand-primary: #C8102E;
+  --colors-brand-primary-super-dark: #ac0210;
+  --color-brand-primary-light: #fd172a;
+  --color-brand-super-light: #fd172a;
+  --color-brand-white: #ffffff;
+  --color-brand-text: #05061B;
+  --color-brand-primary-background: #f4efe6;
+  --color-brand-primary-dark-background: #1c1917;
+  --color-brand-secondary: #012169;
+}
+
+.custom-title{
+  font-family: var(--font-aldrich), sans-serif;
+}
+
+
+/* Action Card */
+.morphCard {
+  max-height: 14rem;
+  backdrop-filter: blur(17px) saturate(80%) !important;
+  -webkit-backdrop-filter: blur(17px) saturate(80%) !important;
+  background-color: rgba(255, 255, 255, 0.49) !important;
+  border: 1px solid rgba(209, 213, 219, 0.3) !important;
+}
+
+/* Neu Button */
+
+.neumorphButton {
+  color: #090909;
+  padding: 0.7em 1.7em;
+  font-size: 18px;
+  font-weight: 700 !important;
+  transition: all 0.2s;
+  padding: 10px 20px !important;
+  border-radius: 100px;
+  background: #e8e8e8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border: 1px solid #e8e8e8;
+  transition: all 0.3s;
+  box-shadow: 1px 1px 2px #c5c5c5, -1px -1px 2px #ffffff;
+}
+
+.neumorphButton:hover {
+  background: var(--accent-color);
+  color: #AC312C;
+}
+
+.neumorphButton>svg {
+  width: 34px;
+  margin-left: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.neumorphButton:hover svg {
+  transform: translateX(5px);
+}
+
+.neumorphButton:active {
+  transform: scale(0.95);
+}
+
+/* MAIN button */
+
+.redBrightBtn {
+  width: 9em;
+  height: 3em;
+  border-radius: 30em;
+  font-size: 15px;
+  font-family: inherit;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  box-shadow: 1px 1px 2px #c5c5c5, -1px -1px 2px #ffffff;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  /* Centering the span */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.redBrightBtn::before {
+  content: "";
+  width: 0;
+  height: 3em;
+  border-radius: 30em;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: linear-gradient(to right, #0fd850 0%, #f9f047 100%);
+  transition: 0.5s ease;
+  display: block;
+  z-index: -1;
+}
+
+.redBrightBtn:hover::before {
+  width: 9em;
+}
+
+.redBrightBtn:hover {
+  box-shadow: 1px 1px 2px var(--secondary-color), -1px -1px 2px #ffffff;
+  transform: translateY(-2px);
+}
+
+@theme inline {
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/*Inline styles for CSS Keyframes*/
+
+@keyframes marquee-up {
+  0% {
+    transform: translateY(0%);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes marquee-down {
+  0% {
+    transform: translateY(-50%);
+  }
+  100% {
+    transform: translateY(0%);
+  }
+}
+
+.animate-marquee-up {
+  animation: marquee-up var(--marquee-duration, 25s) linear infinite;
+}
+
+.animate-marquee-down {
+  animation: marquee-down var(--marquee-duration, 25s) linear infinite;
+}
+
+/* Optional: Pause column on hover */
+.group:hover .animate-marquee-up,
+.group:hover .animate-marquee-down {
+  animation-play-state: paused;
+}

@@ -1,0 +1,1 @@
+export { useGetTrainingPackages } from './hook';
