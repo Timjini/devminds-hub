@@ -143,8 +143,8 @@ export const footerItems = [
 // ];
 
 export const academyItems = [
-  { id: 2, title: "1-on-1 Coaching", url: "/coaching/one-on-one-sessions" },
-  { id: 3, title: "Team Training", url: "/coaching/group-sessions" },
+  { id: 2, title: "Discipline & Injury", url: "/pages/discipline-and-injury" },
+  { id: 3, title: "Terms & Conditions", url: "/pages/terms-and-conditions" },
 ];
 
 export const eventDates = [
@@ -227,7 +227,7 @@ export const steps = [
       title: "Taster Session",
       description:
         "The coach assesses the athlete's abilities, runs targeted drills and tests, and provides personalized feedback.",
-      url:"/bookings/taster-sessions/1"
+      url:"/pages/taster-session"
     },
     {
       number: "02",
