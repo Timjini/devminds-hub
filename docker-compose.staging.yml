@@ -1,0 +1,15 @@
+services:
+  staging-academy:
+    container_name: staging-academy
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL}
+    restart: unless-stopped
+    ports:
+      - "3023:3000"
+    env_file:
+      - .env.staging
+    environment:
+      - NODE_ENV=production
