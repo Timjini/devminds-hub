@@ -1,9 +1,6 @@
 "use client";
 import ActionCard from "@/app/components/common/action-card";
-import EnergeticButton from "@/app/components/common/energetic-button";
 import HeroSection from "@/app/components/common/hero-section";
-import PricingSection from "@/app/components/common/pricing-section";
-import TasterSchedule from "@/app/components/common/taster-schedule";
 import { coachesInfo } from "@/app/data/temp";
 import AcademyOnboardingSteps from "@/features/how-it-works/ui/academy-onboarding-steps";
 import { FAQ } from "@/features/how-it-works/ui/faq";
@@ -13,7 +10,6 @@ import Link from "next/link";
 export default async function LandingPage() {
   // const currentYear = new Date().getFullYear();
 
-  // Coach cards
   const cardItems = coachesInfo.map((card) => {
     return (
       <ActionCard
@@ -46,41 +42,12 @@ export default async function LandingPage() {
         </div>
       </section>
 
-      <section className="py-24 px-6 max-w-5xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          <div className="relative">
-            <div className="absolute -top-10 -left-10 font-aldrich text-[8rem] md:text-[20rem] text-stone-900 leading-none font-black select-none pointer-events-none opacity-10">
-              2026
-            </div>
-            <div className="relative z-10">
-              <h2 className="font-aldrich text-5xl md:text-6xl font-black uppercase mb-8 leading-none">
-                <span className="dark:text-white">Taster</span> <br />
-                <span className="text-brand-primary">Sessions</span>
-              </h2>
-              <p className="dark:text-stone-400 text-lg md:text-xl leading-relaxed mb-10 max-w-md">
-                Experience the impact. Held every third week of the month, these
-                sessions provide a glimpse into world-class technical skills.
-              </p>
-              <div className="w-fit transform transition-transform hover:scale-105">
-                <EnergeticButton url={'/bookings/taster-sessions/1'} title={"Secure It"} />
-              </div>
-            </div>
-          </div>
-
-          {/* Placeholder for session dates or extra visual */}
-          <TasterSchedule />
-        </div>
-      </section>
-
-
       <Gallery />
 
       <AcademyOnboardingSteps />
-      <div className="h-1 bg-lime-400 w-full"></div>
 
-      <PricingSection />
 
-      <div className="h-1 bg-lime-400 w-full"></div>
+      {/* <div className="h-1 bg-brand-secondary w-full"></div> */}
 
       {/* LEGAL & EXPECTATIONS - GRID CARDS */}
       <section className=" py-24">
@@ -110,7 +77,7 @@ export default async function LandingPage() {
 
       <div className="flex flex-col justify-center">
         <h3 className="text-center font-aldrich text-4xl md:text-7xl font-black text-stone-800 dark:text-white mb-6 uppercase tracking-tighter"> OUR COACHES </h3>
-        <hr className=""/>
+        <div className="mt-10 h-1 w-24 bg-brand-primary mx-auto"></div>
       </div>
 
       <div className="max-w-7xl mx-auto items-center py-24 grid grid-cols-1 md:grid-cols-3 justify-center gap-8 px-4">

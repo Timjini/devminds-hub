@@ -110,12 +110,12 @@ export const cardInfo = [
 export const footerItems = [
   {
     id: 1,
-    url: "/contact",
+    url: "/pages/contact",
     title: "Contact",
   },
   {
     id: 3,
-    url: "/dcpa/our-values",
+    url: "/pages/our-values",
     title: "Our Values",
   },
 ];
