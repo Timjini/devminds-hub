@@ -26,9 +26,9 @@ const formatShortDate = (dateStr: string) => {
 const TasterSchedule = () => {
   const [now, setNow] = useState<Date | null>(null);
 
-  useEffect(() => {
-    setNow(new Date());
-  }, []);
+  // useEffect(() => {
+  //   setNow(new Date());
+  // }, []);
 
   const upcomingDate = now
     ? eventDates.map((d) => new Date(d)).find((d) => d > now)

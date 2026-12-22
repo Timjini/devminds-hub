@@ -39,6 +39,10 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "images.unsplash.com/**",
       },
+      {
+        protocol: "https",
+        hostname: "pub-bc4cae30cb704275a2d82ae56b32c9b6.r2.dev/**"
+      }
     ],
   },
   output: "standalone",

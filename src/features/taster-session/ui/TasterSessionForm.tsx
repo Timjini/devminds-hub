@@ -24,9 +24,9 @@ const errorClass = "mt-1 text-xs font-medium text-red-600 dark:text-red-400";
 export function TasterSessionForm({ trainingPackageId }: TasterSessionFormProps) {
  const [nowMs, setNowMs] = useState<number | null>(null);
 
- useEffect(() => {
-    setNowMs(Date.now());
-  }, []);
+ // useEffect(() => {
+ //    setNowMs(Date.now());
+ //  }, []);
   const { bookingMutation } = useTasterSession();
 
   const {

@@ -8,8 +8,8 @@ export default function Page() {
   const trainingPackageId =  1;
 
   return (
-    <main className="min-h-screen text-black dark:text-white">
-      <section className="min-h-screen px-4 pb-12 pt-32">
+    <main className="min-h-screen pt-32 pb-6 px-2">
+      <section className="max-w-5xl mx-auto mt-8">
         <div className="mx-auto max-w-4xl">
           <PageHeader
             badge="Bookings"

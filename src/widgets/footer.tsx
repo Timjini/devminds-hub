@@ -1,4 +1,3 @@
-"use client";
 import { academyItems, footerItems } from "@/app/data/temp";
 import Image from "next/image";
 import Link from "next/link";
@@ -13,7 +12,7 @@ export default async function Footer(){
         </h2>
       </div>
 
-      <div className="relative z-10 mx-auto w-full max-w-screen-xl px-6 py-12 lg:py-16">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
           {/* LOGO & TAGLINE */}
           <div className="md:col-span-5 space-y-6">
@@ -40,14 +39,20 @@ export default async function Footer(){
               {[
                 {
                   name: "Instagram",
-                  image:"images/instagram.svg",
-                  url: "https://www.instagram.com/dwainchambers",
+                  image:"https://pub-bc4cae30cb704275a2d82ae56b32c9b6.r2.dev/cfs/dcpa/instagram.svg",
+                  url: "https://www.instagram.com/dcpacademy",
                 },
                 {
                   name: "Facebook",
-                  image:"images/facebook.svg",
+                  image:"https://pub-bc4cae30cb704275a2d82ae56b32c9b6.r2.dev/cfs/dcpa/facebook.svg",
                   url: "https://www.facebook.com/chambersforsport/",
                 },
+
+                {
+                  name: "LinkedIn",
+                  image:"https://pub-bc4cae30cb704275a2d82ae56b32c9b6.r2.dev/cfs/dcpa/linkedin.png",
+                  url: "https://www.linkedin.com/company/dwain-chambers-performance-academy",
+                }
               ].map((social) => (
                 <Link
                   key={social.name}

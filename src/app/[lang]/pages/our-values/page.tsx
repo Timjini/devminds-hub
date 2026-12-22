@@ -71,7 +71,7 @@ const Page = () => {
 
   return (
     <section className="min-h-screen pt-32 pb-6 px-2">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-5xl mx-auto mt-8">
         {/* Header Section */}
         <PageHeader
           badge="The Athlete Standard"
@@ -84,25 +84,21 @@ const Page = () => {
           {commitments.map((item, index) => (
             <div
               key={index}
-              className={` border dark:bg-stone-900 dark:border-stone-200 p-8 rounded-3xl shadow-sm transition-all hover:shadow-md flex flex-col ${
+              className={` border  p-8 rounded-3xl shadow-sm transition-all hover:shadow-md flex flex-col ${
                 item.id === "01"
-                  ? "lg:col-span-2 dark:bg-stone-900  border-none"
+                  ? "lg:col-span-2 border-none"
                   : ""
               }`}
             >
-              <div className="flex text-gray-900 justify-between items-start mb-6">
+              <div className="flex  justify-between items-start mb-6">
                 <div
-                  className={`${
-                    item.id === "01"
-                      ? "bg-stone-100"
-                      : "bg-stone-100 text-stone-900"
-                  } p-3 rounded-xl`}
+                  className="bg-stone-100 text-stone-900 p-3 rounded-xl"
                 >
                   {item.icon}
                 </div>
                 <span
                   className={`font-aldrich text-3xl font-black ${
-                    item.id === "01" ? "text-stone-700/50" : "dark:text-stone-100"
+                    item.id === "01" ? "" : ""
                   }`}
                 >
                   {item.id}

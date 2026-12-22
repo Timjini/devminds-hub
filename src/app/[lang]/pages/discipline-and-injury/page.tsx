@@ -1,23 +1,15 @@
+import PageHeader from "@/app/components/common/page-header";
 import { Activity, AlertTriangle, Shirt } from "lucide-react";
 
 const DisciplineInjury = () => {
   return (
-    <section className="py-24 px-6 min-h-screen font-sans pt-32 pb-6 px-2">
-      <div className="max-w-5xl mx-auto">
-        <div className="mb-16 border-l-8 border-brand-primary pl-8">
-          <span className="font-aldrich text-brand-primary text-xs font-bold uppercase tracking-[0.5em] block mb-2">
-            Standard Operating Procedures
-          </span>
-          <h1 className="font-aldrich text-4xl md:text-6xl font-black uppercase tracking-tighter mb-6">
-            Discipline <span className="text-brand-primary">&</span> Injury
-          </h1>
-          <p className="text-lg md:text-xl max-w-3xl leading-relaxed">
-            Maintaining a high-performance environment requires{" "}
-            <span className="font-bold">
-              mutual respect, discipline, and physical readiness.
-            </span>
-          </p>
-        </div>
+    <section className="min-h-screen pt-32 pb-6 px-2">
+      <div className="max-w-5xl mx-auto mt-8">
+        <PageHeader
+          badge="Standard Operating Procedures"
+          title="Discipline & Injury"
+          description="Maintaining a high-performance environment requires mutual respect, discipline, and physical readiness."
+        />
 
         <div className="grid grid-cols-1 gap-12 relative z-10">
           <div className=" border border-stone-200 p-8 rounded-2xl shadow-sm">
